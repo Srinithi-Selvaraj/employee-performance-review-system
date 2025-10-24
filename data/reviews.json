@@ -1,0 +1,37 @@
+[
+  {
+    "id": 101,
+    "name": "Priya Sharma",
+    "department": "Human Resources",
+    "rating": 5,
+    "feedback": "Outstanding leadership and communication skills. Always supports team morale."
+  },
+  {
+    "id": 102,
+    "name": "Rahul Verma",
+    "department": "Software Development",
+    "rating": 4,
+    "feedback": "Delivers quality code on time. Can improve in documenting projects better."
+  },
+  {
+    "id": 103,
+    "name": "Sneha Iyer",
+    "department": "Marketing",
+    "rating": 3,
+    "feedback": "Creative campaigns but needs to coordinate better with sales team."
+  },
+  {
+    "id": 104,
+    "name": "Karthik Raj",
+    "department": "Finance",
+    "rating": 5,
+    "feedback": "Excellent accuracy and reliability in reporting. Great attention to detail."
+  },
+  {
+    "id": 105,
+    "name": "Divya Nair",
+    "department": "Customer Support",
+    "rating": 4,
+    "feedback": "Handles customers with patience and empathy. Could improve response time slightly."
+  }
+]

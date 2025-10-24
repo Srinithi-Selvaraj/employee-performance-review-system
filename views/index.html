@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Performance Dashboard</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/chart.min.js"></script>
+</head>
+<body>
+<div class="dashboard">
+    <aside class="sidebar">
+        <h2>🏢 Employee System</h2>
+        <a href="/">Dashboard</a>
+        <a href="/add-review">Add Review</a>
+        <a href="/view-reviews">View Reviews</a>
+    </aside>
+
+    <main class="main-content">
+        <h1>📊 Performance Overview</h1>
+        <canvas id="ratingChart" width="400" height="200"></canvas>
+    </main>
+</div>
+
+<script>
+fetch('/api/chart-data')
+    .then(res => res.json())
+    .then(data => {
+        const ctx = document.getElementById('ratingChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: data.labels,
+                datasets: [{
+                    label: 'Average Rating by Department',
+                    data: data.averages,
+                    backgroundColor: '#007bff'
+                }]
+            },
+            options: {
+                scales: {
+                    y: { beginAtZero: true, max: 5 }
+                }
+            }
+        });
+    });
+</script>
+</body>
+</html>
